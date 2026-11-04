@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#0c0c14" />
+    <title>金手指</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="enemyPanel" hidden>
+      <div class="enemyHead"><b id="enemyName"></b><span id="enemyArmor"></span><span id="fightLabel"></span></div>
+      <div class="bar"><i id="enemyBar"></i><span id="enemyHp"></span></div>
+      <div id="heads"></div>
+      <div id="intent"></div>
+      <div id="incoming"></div>
+    </div>
+    <button id="soundBtn" hidden aria-label="声音"></button>
+    <div id="status" hidden>
+      <div class="bar hpBar"><i id="hpBar"></i><span id="hpText"></span></div>
+      <div id="shield"></div>
+      <div id="energyLabel">能量</div>
+      <div id="energy"></div>
+    </div>
+    <div id="handZone" hidden>
+      <div id="info">
+        <div id="infoText"></div>
+        <div id="infoBtns"><button id="deckBtn"></button><button id="endTurn">结束回合</button></div>
+      </div>
+      <div id="hand"></div>
+    </div>
+    <div id="overlay" hidden></div>
+    <div id="poster" hidden>
+      <div class="posterCard">
+        <em id="posterTag"></em>
+        <canvas id="posterArt" width="16" height="16"></canvas>
+        <b id="posterName"></b>
+        <p id="posterText"></p>
+      </div>
+    </div>
+    <div id="crash" hidden></div>
+    <div id="intro" hidden><canvas></canvas><p>点一下，吹一吹卡带</p></div>
+    <div id="toast" hidden></div>
+    <script type="module" src="/src/battleMain.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "golden-finger",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build && tsx scripts/bundle.ts",
+    "test": "vitest run",
+    "sim": "tsx src/sim/cli.ts",
+    "combos": "tsx src/sim/combos.ts",
+    "e2e": "tsx scripts/e2e-battle.ts",
+    "e2e:classic": "tsx scripts/e2e.ts",
+    "balance": "tsx src/battle/cli.ts"
+  },
+  "dependencies": {
+    "pixi.js": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "playwright": "^1.64.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.0"
+  }
+}
